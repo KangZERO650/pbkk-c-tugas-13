@@ -1,0 +1,29 @@
+# Laravel dependencies & build artifacts
+laravel-hello-world/vendor/
+laravel-hello-world/node_modules/
+laravel-hello-world/public/build/
+laravel-hello-world/public/hot
+laravel-hello-world/public/storage
+
+# Environment & runtime files
+laravel-hello-world/.env
+laravel-hello-world/.env.backup
+laravel-hello-world/.env.production
+laravel-hello-world/.phpunit.result.cache
+laravel-hello-world/storage/*.key
+laravel-hello-world/storage/logs/*.log
+laravel-hello-world/storage/framework/cache/data/*
+!laravel-hello-world/storage/framework/cache/data/.gitignore
+laravel-hello-world/storage/framework/sessions/*
+!laravel-hello-world/storage/framework/sessions/.gitignore
+laravel-hello-world/storage/framework/views/*.php
+laravel-hello-world/bootstrap/cache/*.php
+!laravel-hello-world/bootstrap/cache/.gitignore
+laravel-hello-world/database/*.sqlite
+laravel-hello-world/database/*.sqlite-journal
+
+# IDE & OS clutter
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
